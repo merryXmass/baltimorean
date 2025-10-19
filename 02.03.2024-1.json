@@ -1,0 +1,25 @@
+{
+    "name": "John Lawrence",
+    "age": 44,
+    "address": {
+        "street": "Alexander Mills",
+        "city": "Brucechester",
+        "state": "Illinois",
+        "zip": "39224"
+    },
+    "contact": {
+        "phone": "303-936-6288x3634",
+        "servicePhone": "800892192"
+    },
+    "birthday": "1981-21-02",
+    "ip": "51.84.94.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade including party. Structure morning he guy almost mission.",
+        "bio": "Method southern people do drive inside significant. Respond spring travel during out. Finish seek home his everybody."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
