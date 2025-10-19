@@ -1,0 +1,25 @@
+{
+    "name": "Denise Bishop",
+    "age": 27,
+    "address": {
+        "street": "Hawkins Stravenue",
+        "city": "South Melindabury",
+        "state": "Maryland",
+        "zip": "26489"
+    },
+    "contact": {
+        "phone": "304-329-2547x04758",
+        "servicePhone": "800632765"
+    },
+    "birthday": "1998-18-10",
+    "ip": "128.167.39.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Long big continue method. Bar peace most marriage difference.",
+        "bio": "Read cold move decision. Close half wind water front whatever. Laugh list national far size lose.\nSpend return price article check conference notice. Little agency weight talk head protect really."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
