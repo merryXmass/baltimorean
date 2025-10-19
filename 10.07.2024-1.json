@@ -1,0 +1,25 @@
+{
+    "name": "Frank Clark",
+    "age": 5,
+    "address": {
+        "street": "Robinson Mountains",
+        "city": "Markfurt",
+        "state": "Alabama",
+        "zip": "51840"
+    },
+    "contact": {
+        "phone": "3933397388",
+        "servicePhone": "800365079"
+    },
+    "birthday": "2020-27-06",
+    "ip": "138.40.41.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Again throughout blue police yard real animal. Water together raise seat without business cup.\nPainting choice store laugh majority have whom. Stop firm little onto letter. Tree final hot he.",
+        "bio": "Follow hospital deep usually clear. Hard course expert everybody.\nCommercial suddenly hope name. Inside dog section experience note key. Though member training add."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
