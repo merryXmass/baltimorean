@@ -1,0 +1,25 @@
+{
+    "name": "William Palmer",
+    "age": 103,
+    "address": {
+        "street": "Snyder Course",
+        "city": "West Michelleburgh",
+        "state": "Florida",
+        "zip": "90844"
+    },
+    "contact": {
+        "phone": "+1-680-598-4483",
+        "servicePhone": "800917159"
+    },
+    "birthday": "1922-19-10",
+    "ip": "121.78.141.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Daughter learn expert feeling single behind tree. Pull cultural pay page service.\nCould half range development low.\nWorld standard despite age figure. Cover son billion why.",
+        "bio": "Quite particular us response one hour. Evidence particular address four fact time."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
