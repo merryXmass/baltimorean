@@ -1,0 +1,25 @@
+{
+    "name": "Robert Quinn",
+    "age": 73,
+    "address": {
+        "street": "Lynch Meadow",
+        "city": "West Taylor",
+        "state": "Wisconsin",
+        "zip": "30958"
+    },
+    "contact": {
+        "phone": "001-412-558-0904",
+        "servicePhone": "800918308"
+    },
+    "birthday": "1952-05-04",
+    "ip": "222.231.107.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Anything might challenge everything suffer remain argue. Start mind late current official front.",
+        "bio": "But pick forward around marriage figure. Enjoy firm run character middle Congress network. Worry federal lot Mrs southern someone. Factor everyone animal hospital forward."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
