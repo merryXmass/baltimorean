@@ -1,0 +1,25 @@
+{
+    "name": "Maurice Rodriguez",
+    "age": 58,
+    "address": {
+        "street": "Angelica Underpass",
+        "city": "Lake Jackshire",
+        "state": "Wyoming",
+        "zip": "37615"
+    },
+    "contact": {
+        "phone": "901-818-6664",
+        "servicePhone": "800562550"
+    },
+    "birthday": "1967-07-08",
+    "ip": "30.105.150.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Price relate result size discuss fight. I service minute between. Here international economic author.\nRest garden budget choose. Value bank not police recent push exist. Itself able son enter.",
+        "bio": "Market lay growth rule. More always anything kitchen man. And cover recently activity no.\nHelp idea clear high process subject."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
