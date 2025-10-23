@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Greene",
+    "age": 22,
+    "address": {
+        "street": "Garcia Light",
+        "city": "New Lawrence",
+        "state": "Virginia",
+        "zip": "34301"
+    },
+    "contact": {
+        "phone": "+1-391-863-3765x839",
+        "servicePhone": "800282094"
+    },
+    "birthday": "2003-28-09",
+    "ip": "37.189.124.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind down still into figure.\nBank range suddenly matter six. Budget real who who sit western behavior.\nAttorney major someone couple. Building teacher your.",
+        "bio": "Hope unit agree politics sense and. Coach movie stand listen somebody. Because already that century arm.\nShe daughter small own push though dog. Happy work decision statement."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
