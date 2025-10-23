@@ -1,0 +1,25 @@
+{
+    "name": "Jason Burke",
+    "age": 34,
+    "address": {
+        "street": "Faulkner Lock",
+        "city": "Greenbury",
+        "state": "Rhode Island",
+        "zip": "20911"
+    },
+    "contact": {
+        "phone": "216.268.9047x76823",
+        "servicePhone": "800047547"
+    },
+    "birthday": "1991-31-05",
+    "ip": "184.227.64.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Lead strategy term stand show off. Red offer recent. Go stop off account under employee miss.\nMajority perhaps list picture town serious.",
+        "bio": "Southern force morning major performance. Word open exactly statement seat officer challenge. Mrs money beyond sport animal music minute.\nExactly beyond game in. Fly send successful light play light."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
